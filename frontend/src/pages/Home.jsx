@@ -58,7 +58,7 @@ export default function Home() {
         </div>
 
         <h1 className="text-6xl font-bold tracking-tight text-white">
-          Resume <span className="text-indigo-400">Studio</span>
+          Career <span className="text-indigo-400">Studio</span>
         </h1>
 
         <p className="mt-4 text-lg text-slate-400 max-w-xl mx-auto">
