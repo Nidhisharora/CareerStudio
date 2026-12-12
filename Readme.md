@@ -334,7 +334,7 @@ pip install -r requirements.txt
 
 # 🤝 Contributing
 
-For contribution guidelines, please read [CONTRIBUTING.md](CONTRIBUTING.md).
+For contribution guidelines, please read [Contributing.md](Contributing.md).
 ---
 
 # 📄 License
